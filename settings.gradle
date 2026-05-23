@@ -1,0 +1,2 @@
+rootProject.name = 'glamour-x-app'
+include ':app'
